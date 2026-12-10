@@ -1,0 +1,7 @@
+{
+  "name": "caption-check",
+  "version": "0.1.0",
+  "description": "Checks a video's captions: counts sound and music tags, flags and fixes likely errors, and measures caption timing against moving mouths.",
+  "author": { "name": "Kylie" },
+  "license": "MIT"
+}

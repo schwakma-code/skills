@@ -1,0 +1,14 @@
+{
+  "name": "schwakma-code-plugins",
+  "description": "Plugins by Kylie for film and media research in Claude Code.",
+  "owner": {
+    "name": "Kylie"
+  },
+  "plugins": [
+    {
+      "name": "caption-check",
+      "description": "Checks a video's captions: counts sound and music tags, flags and fixes likely errors, and measures caption timing against moving mouths.",
+      "source": "./plugins/caption-check"
+    }
+  ]
+}
