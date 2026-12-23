@@ -9,6 +9,11 @@
       "name": "caption-check",
       "description": "Checks a video's captions: counts sound and music tags, flags and fixes likely errors, and measures caption timing against moving mouths.",
       "source": "./plugins/caption-check"
+    },
+    {
+      "name": "sound-compare",
+      "description": "Compares the sound of two versions of a clip (an original and a remake, AI rebuild, dub or remaster): loudness, loudness range, true peak and brightness, with a plain-words report.",
+      "source": "./plugins/sound-compare"
     }
   ]
 }

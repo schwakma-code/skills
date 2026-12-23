@@ -1,0 +1,7 @@
+{
+  "name": "sound-compare",
+  "version": "0.1.0",
+  "description": "Compares the sound of two versions of a clip (an original and a remake, AI rebuild, dub or remaster): loudness, loudness range, true peak and brightness, with a plain-words report.",
+  "author": { "name": "Kylie" },
+  "license": "MIT"
+}
