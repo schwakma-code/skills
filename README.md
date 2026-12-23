@@ -12,11 +12,11 @@ beside an untouched copy of the original.
 **Claude Code**
 
 ```
-/plugin marketplace add schwakma-code/caption-check-marketplace
+/plugin marketplace add schwakma-code/skills
 /plugin install caption-check@schwakma-code-plugins
 ```
 
-**Cowork**: Customize → Plugins → Add marketplace → `schwakma-code/caption-check-marketplace`.
+**Cowork**: Customize → Plugins → Add marketplace → `schwakma-code/skills`.
 
 Then ask Claude to check the captions of a video, with a link or a file.
 
