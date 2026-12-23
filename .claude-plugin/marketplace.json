@@ -14,6 +14,11 @@
       "name": "sound-compare",
       "description": "Compares the sound of two versions of a clip (an original and a remake, AI rebuild, dub or remaster): loudness, loudness range, true peak and brightness, with a plain-words report.",
       "source": "./plugins/sound-compare"
+    },
+    {
+      "name": "three-layers",
+      "description": "Rebuilds a short clip's sound in three layers, dialogue, music and effects, by fixed rules and without the original audio: AI effects from the picture (MMAudio), music by genre mood, AI voices from the captions, mixed by one rule.",
+      "source": "./plugins/three-layers"
     }
   ]
 }

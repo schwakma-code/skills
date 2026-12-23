@@ -1,0 +1,7 @@
+{
+  "name": "three-layers",
+  "version": "0.1.0",
+  "description": "Rebuilds a short clip's sound in three layers, dialogue, music and effects, by fixed rules and without the original audio: AI effects from the picture (MMAudio), music by genre mood, AI voices from the captions, mixed by one rule.",
+  "author": { "name": "Kylie" },
+  "license": "MIT"
+}
